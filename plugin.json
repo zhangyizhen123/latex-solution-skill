@@ -1,0 +1,10 @@
+{
+  "name": "latex-solution",
+  "version": "1.0.0",
+  "description": "根据离散数学作业题目生成 LaTeX 解答源码。苏联教材风格，Rosen 符号体系。",
+  "author": "ZHEN",
+  "license": "MIT",
+  "skills": [
+    "latex-solution.md"
+  ]
+}
